@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Competitions — Team Tejas | Model Satellite &amp; Model Rocketry at TEKNOFEST</title>
+<meta name="claude:search" content="Competitions page for Team Tejas, a student aerospace club at Vidya Vikas Engineering and Technology, Mysuru. It explains the two TEKNOFEST categories the club is entering — the International Model Satellite competition and the Model Rocketry competition — with mission profiles, subsystem breakdowns, design-report stages, the engineering toolchain, team structure and FAQs. Dark navy and amber layout with SVG technical diagrams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--surface:#101829;--line:#243049;--text:#e9edf7;--muted:#95a2bd;--flame:#ff9d2e;--flame-soft:#ffc46b;--cyan:#56d9e8;--max:1120px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+a{color:var(--flame-soft)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--flame);font-weight:600;margin:0 0 14px}
+section{padding:80px 0;border-top:1px solid var(--line)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:64ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(12px);background:rgba(7,11,22,.82);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk';font-weight:700;letter-spacing:.04em;text-decoration:none;color:var(--text);font-size:1.02rem}
+.nav nav{margin-left:auto;display:flex;gap:22px;font-size:.92rem}
+.nav nav a{color:var(--muted);text-decoration:none}
+.nav nav a:hover,.nav nav a.on{color:var(--flame-soft)}
+@media(max-width:560px){.nav nav{gap:14px;font-size:.84rem}.brand span{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html">
+    <svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#ff9d2e" stroke-width="2"/><path d="M20 7c4 5 5.5 9.5 5.5 13.5S23 28 20 31c-3-3-5.5-6.5-5.5-10.5S16 12 20 7z" fill="#ff9d2e"/><circle cx="20" cy="18" r="2.6" fill="#070b16"/></svg>
+    TEAM TEJAS <span style="color:var(--muted);font-weight:400;font-size:.8rem">· VVET Mysuru</span>
+  </a>
+  <nav><a href="index.html">Home</a><a class="on" href="competitions.html">Competitions</a><a href="index.html#join">Join</a><a href="index.html#support">Support us</a></nav>
+</div></header>
+
+<style>
+.head{padding:70px 0 64px;border-top:0;background:linear-gradient(180deg,rgba(255,157,46,.05),transparent)}
+.head h1{font-size:clamp(2.1rem,5.2vw,3.4rem);max-width:18ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:18px;margin-top:40px;border-top:1px solid var(--line);padding-top:26px}
+.stat b{display:block;font-family:'Space Grotesk';font-size:1.6rem;color:var(--flame)}
+.stat span{font-size:.82rem;color:var(--muted)}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+</style>
+<div class="head"><div class="wrap">
+  <p class="eyebrow">Our campaign</p>
+  <h1>Two categories, judged long before launch day.</h1>
+  <p class="lead">TEKNOFEST is an aviation, space and technology festival held in Türkiye, with international student competitions across dozens of categories. Team Tejas is entering two of them. In both, teams are filtered by written design reports first — so most of this campaign is engineering on paper, defended in front of a jury, long before anything is allowed to fly.</p>
+  <div class="stats">
+    <div class="stat"><b>02</b><span>Competition domains</span></div>
+    <div class="stat"><b>30–35</b><span>Members on the team</span></div>
+    <div class="stat"><b>05</b><span>Subsystem groups</span></div>
+    <div class="stat"><b>2+</b><span>Design reports per entry</span></div>
+    <div class="stat"><b>0</b><span>Flights so far — honestly</span></div>
+  </div>
+</div></div>
+
+<style>
+.dom{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+.dom .viz{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;position:sticky;top:86px}
+.subs{display:grid;gap:12px;margin-top:26px}
+.sub{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:var(--surface)}
+.sub h4{margin:0 0 4px;font-family:'Space Grotesk';font-size:.98rem;display:flex;gap:10px;align-items:baseline}
+.sub h4 i{font-style:normal;font-size:.7rem;letter-spacing:.14em;color:var(--cyan)}
+.sub p{margin:0;font-size:.9rem;color:var(--muted)}
+.kv{margin:26px 0 0;border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;text-align:right;font-family:'Space Grotesk'}
+@media(max-width:900px){.dom{grid-template-columns:1fr;gap:28px}.dom .viz{position:static;order:-1}}
+</style>
+
+<section id="satellite"><div class="wrap">
+  <p class="eyebrow">Domain 01</p>
+  <h2 style="font-size:clamp(1.7rem,3.8vw,2.4rem)">International Model Satellite</h2>
+  <p class="lead" style="margin-bottom:40px">A model satellite — a CanSat — is a complete spacecraft shrunk to the size of a drink can. It is carried up by a rocket or drone, released at altitude, and must survive the fall on its own while reporting what it sees. The competition asks for a carrier that separates mid-air and releases a science payload, with both halves recovered intact.</p>
+
+  <div class="dom">
+    <div>
+      <h3 style="font-size:1.15rem">Mission profile</h3>
+      <p style="color:var(--muted);font-size:.96rem">Ascent inside the carrier rocket → release at altitude → controlled descent on the primary recovery system → separation at a commanded altitude → the payload descends independently and keeps transmitting → both bodies land and are located from the telemetry trail.</p>
+
+      <h3 style="font-size:1.15rem;margin-top:34px">What we have to design</h3>
+      <div class="subs">
+        <div class="sub"><h4>Structure <i>MECHANICAL</i></h4><p>A can-sized frame that survives launch loads and deployment shock while staying inside a strict mass and volume budget. Designed in CAD, verified with FEA, 3D-printed and tested to failure.</p></div>
+        <div class="sub"><h4>Separation mechanism <i>MECHANICAL</i></h4><p>A release that fires once, at the right altitude, and never fires early. Servo or burn-wire, with a mechanical lock and a ground-test record proving reliability.</p></div>
+        <div class="sub"><h4>Descent control <i>RECOVERY</i></h4><p>Parachute sizing for a specified descent rate, plus an aerodynamic descent concept for the payload. Drop tests from height, with video, to verify the real rate against the calculation.</p></div>
+        <div class="sub"><h4>Avionics <i>ELECTRONICS</i></h4><p>Flight computer, barometric and inertial sensors, GPS, power management and a custom PCB. It must log locally as well as transmit, because radio links fail.</p></div>
+        <div class="sub"><h4>Communications <i>RF</i></h4><p>Continuous telemetry downlink at a fixed rate throughout the flight, with a link budget worked out rather than guessed, and antennas we have actually range-tested.</p></div>
+        <div class="sub"><h4>Ground station <i>SOFTWARE</i></h4><p>Live decoding, plotting and logging, plus a command path for the separation signal. If the jury cannot see the data arriving in real time, the mission does not count.</p></div>
+      </div>
+
+      <dl class="kv">
+        <div><dt>Flight article</dt><dd>Carrier + payload</dd></div>
+        <div><dt>Telemetry</dt><dd>Continuous, live</dd></div>
+        <div><dt>Primary risk</dt><dd>Recovery failure</dd></div>
+        <div><dt>Judged on</dt><dd>Reports, then flight</dd></div>
+      </dl>
+    </div>
+
+    <figure class="viz" style="margin:0">
+      <svg viewBox="0 0 320 480" width="100%" role="img" aria-label="Diagram of a model satellite mission from release to separation to landing">
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16203a"/><stop offset="1" stop-color="#0a0f1c"/></linearGradient></defs>
+        <rect width="320" height="480" rx="12" fill="url(#g1)"/>
+        <g stroke="#243049" stroke-dasharray="4 6"><path d="M30 90h260M30 220h260M30 350h260"/></g>
+        <g fill="#95a2bd" font-family="Space Grotesk" font-size="9" letter-spacing="1.6">
+          <text x="30" y="82">1 · RELEASE</text><text x="30" y="212">2 · DESCENT &amp; SEPARATION</text><text x="30" y="342">3 · INDEPENDENT DESCENT</text><text x="30" y="462">4 · RECOVERY</text>
+        </g>
+        <!-- stage 1 -->
+        <g transform="translate(160,112)">
+          <rect x="-11" y="-16" width="22" height="32" rx="4" fill="#1d2942" stroke="#eef2fa" stroke-width="1.5"/>
+          <rect x="-7" y="-11" width="14" height="6" rx="2" fill="#ff9d2e" opacity=".8"/>
+          <circle cx="0" cy="6" r="2.6" fill="#56d9e8"/>
+          <path d="M0 20v16" stroke="#56d9e8" stroke-width="1.2" stroke-dasharray="3 4"/>
+        </g>
+        <!-- stage 2 -->
+        <g transform="translate(160,232)">
+          <path d="M-30 -24q30-26 60 0z" fill="#ff9d2e" opacity=".3"/>
+          <path d="M-30 -24q30-26 60 0" fill="none" stroke="#ff9d2e" stroke-width="1.8"/>
+          <path d="M-30 -24L0 2M30 -24L0 2M-12 -32v34M12 -32v34" stroke="#ff9d2e" stroke-width=".9" opacity=".65"/>
+          <rect x="-11" y="2" width="22" height="26" rx="4" fill="#1d2942" stroke="#eef2fa" stroke-width="1.4"/>
+          <path d="M-11 20h22" stroke="#ff9d2e" stroke-width="1.6" stroke-dasharray="3 3"/>
+          <text x="22" y="18" fill="#ff9d2e" font-family="Space Grotesk" font-size="8" letter-spacing="1">SEP LINE</text>
+        </g>
+        <!-- stage 3 -->
+        <g transform="translate(160,366)">
+          <g transform="translate(-44,0)">
+            <path d="M-22 -18q22-20 44 0z" fill="#ff9d2e" opacity=".25"/>
+            <path d="M-22 -18q22-20 44 0" fill="none" stroke="#ff9d2e" stroke-width="1.5"/>
+            <path d="M-22 -18L0 2M22 -18L0 2" stroke="#ff9d2e" stroke-width=".9"/>
+            <rect x="-8" y="2" width="16" height="18" rx="3" fill="#1d2942" stroke="#eef2fa" stroke-width="1.2"/>
+            <text x="-26" y="34" fill="#95a2bd" font-family="Space Grotesk" font-size="7.5" letter-spacing="1">CARRIER</text>
+          </g>
+          <g transform="translate(46,0)">
+            <path d="M0 -18l12 10-12 10-12-10z" fill="none" stroke="#56d9e8" stroke-width="1.5"/>
+            <rect x="-7" y="4" width="14" height="16" rx="3" fill="#1d2942" stroke="#56d9e8" stroke-width="1.2"/>
+            <g stroke="#56d9e8" stroke-width=".9" opacity=".5"><path d="M10 10q14 2 20 12M10 15q16 6 22 16"/></g>
+            <text x="-22" y="34" fill="#95a2bd" font-family="Space Grotesk" font-size="7.5" letter-spacing="1">PAYLOAD</text>
+          </g>
+        </g>
+        <path d="M30 442h260" stroke="#243049" stroke-width="1.6"/>
+        <g fill="#2a3b5c"><path d="M92 442l10-12 10 12zM198 442l12-14 12 14z"/></g>
+      </svg>
+      <figcaption style="font-size:.8rem;color:var(--muted);margin-top:12px">Mission concept drawing — our own, not to scale.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<section id="rocketry"><div class="wrap">
+  <p class="eyebrow">Domain 02</p>
+  <h2 style="font-size:clamp(1.7rem,3.8vw,2.4rem)">Model Rocketry</h2>
+  <p class="lead" style="margin-bottom:40px">A solid-motor rocket that carries a payload to a nominated target altitude and brings it back undamaged. The scoring punishes both undershoot and overshoot, so this is not a contest about building the biggest rocket — it is about predicting, honestly and in advance, exactly how high yours will go.</p>
+
+  <div class="dom">
+    <div>
+      <h3 style="font-size:1.15rem">Mission profile</h3>
+      <p style="color:var(--muted);font-size:.96rem">Pad setup and safety check → ignition and powered ascent → burnout and coast → apogee detection and drogue deployment → stabilised fall → main parachute at low altitude → landing, recovery, and handing over the flight data.</p>
+
+      <h3 style="font-size:1.15rem;margin-top:34px">What we have to design</h3>
+      <div class="subs">
+        <div class="sub"><h4>Airframe <i>STRUCTURES</i></h4><p>Body tubes, couplers, bulkheads and a nose cone that take thrust and aerodynamic loads without buckling. Material choice drives the entire mass budget, which drives the altitude.</p></div>
+        <div class="sub"><h4>Aerodynamics <i>ANALYSIS</i></h4><p>Fin planform and stability margin — centre of pressure behind centre of gravity by a healthy margin, at every point in the burn. Simulated, then verified by swing test.</p></div>
+        <div class="sub"><h4>Recovery <i>MECHANISM</i></h4><p>Dual-event deployment: a small drogue at apogee to stop the rocket from ripping itself apart, then the main canopy low down for a soft landing. Ejection charge sizing and ground ejection tests included.</p></div>
+        <div class="sub"><h4>Avionics bay <i>ELECTRONICS</i></h4><p>Commercial altimeter plus our own logging board, shock-mounted, with independent power and a wiring loom that survives 10 g. Redundancy is not optional here.</p></div>
+        <div class="sub"><h4>Payload <i>MISSION</i></h4><p>A mass-simulated or instrumented payload carried to altitude and returned intact, mounted so it cannot shift in flight.</p></div>
+        <div class="sub"><h4>Launch operations <i>SAFETY</i></h4><p>Checklists, arming procedure, pad roles, range safety compliance and a documented abort plan. The jury reviews process as closely as hardware.</p></div>
+      </div>
+
+      <dl class="kv">
+        <div><dt>Scoring driver</dt><dd>Altitude accuracy</dd></div>
+        <div><dt>Recovery</dt><dd>Dual event</dd></div>
+        <div><dt>Primary risk</dt><dd>Deployment timing</dd></div>
+        <div><dt>Proof required</dt><dd>Logged flight data</dd></div>
+      </dl>
+    </div>
+
+    <figure class="viz" style="margin:0">
+      <svg viewBox="0 0 320 480" width="100%" role="img" aria-label="Cutaway diagram of a sounding rocket showing nose cone, payload, recovery, avionics and motor sections">
+        <rect width="320" height="480" rx="12" fill="#0b1222"/>
+        <g transform="translate(118,34)">
+          <path d="M22 0c10 16 16 34 16 50H6C6 34 12 16 22 0z" fill="#eef2fa"/>
+          <rect x="6" y="50" width="32" height="80" fill="#c9d2e4"/>
+          <rect x="6" y="130" width="32" height="70" fill="#eef2fa"/>
+          <rect x="6" y="200" width="32" height="54" fill="#c9d2e4"/>
+          <rect x="6" y="254" width="32" height="112" fill="#8e9ab5"/>
+          <path d="M6 366h32l-4 16H10z" fill="#2a3b5c"/>
+          <path d="M6 300L-22 374H6zM38 300l28 74H38z" fill="#ff9d2e"/>
+          <g stroke="#070b16" stroke-width="1.5" opacity=".5"><path d="M6 50h32M6 130h32M6 200h32M6 254h32M6 366h32"/></g>
+          <circle cx="22" cy="165" r="5" fill="none" stroke="#56d9e8" stroke-width="1.6"/>
+          <rect x="12" y="215" width="20" height="26" rx="2" fill="#1d2942" stroke="#56d9e8" stroke-width="1.2"/>
+          <path d="M14 272q8-10 16 0M14 292q8-10 16 0M14 312q8-10 16 0" stroke="#ff9d2e" stroke-width="1.4" fill="none" opacity=".8"/>
+        </g>
+        <g font-family="Space Grotesk" font-size="9" letter-spacing="1.2">
+          <g stroke="#243049" stroke-width="1">
+            <path d="M156 24h66M156 90h66M156 165h66M156 228h66M156 310h66M156 388h66"/>
+          </g>
+          <g fill="#95a2bd">
+            <text x="226" y="27">NOSE CONE</text><text x="226" y="93">PAYLOAD BAY</text><text x="226" y="168" fill="#56d9e8">RECOVERY</text><text x="226" y="231" fill="#56d9e8">AVIONICS</text><text x="226" y="313" fill="#ff9d2e">MOTOR</text><text x="226" y="391">FINS &amp; BOAT-TAIL</text>
+          </g>
+        </g>
+        <g fill="#95a2bd" font-family="Space Grotesk" font-size="8" letter-spacing="1.4"><text x="20" y="462">STABILITY MARGIN · CP AFT OF CG</text></g>
+        <path d="M20 440h280" stroke="#243049"/>
+        <g transform="translate(78,424)"><circle cx="0" cy="0" r="4" fill="none" stroke="#56d9e8" stroke-width="1.4"/><text x="-4" y="-9" fill="#56d9e8" font-family="Space Grotesk" font-size="8">CG</text></g>
+        <g transform="translate(168,424)"><circle cx="0" cy="0" r="4" fill="none" stroke="#ff9d2e" stroke-width="1.4"/><text x="-4" y="-9" fill="#ff9d2e" font-family="Space Grotesk" font-size="8">CP</text></g>
+        <path d="M82 424h82" stroke="#243049" stroke-dasharray="3 4"/>
+      </svg>
+      <figcaption style="font-size:.8rem;color:var(--muted);margin-top:12px">Section layout drawing — our own, not to scale.</figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<style>
+.stages{width:100%;border-collapse:collapse;margin-top:30px;font-size:.93rem}
+.stages th,.stages td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.stages th{font-family:'Space Grotesk';font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--flame);font-weight:600}
+.stages td:first-child{font-family:'Space Grotesk';color:var(--text);white-space:nowrap}
+.stages td:last-child{color:var(--muted)}
+@media(max-width:680px){.stages,.stages tbody,.stages tr,.stages td{display:block;width:100%}.stages thead{display:none}.stages tr{border-bottom:1px solid var(--line);padding:12px 0}.stages td{border:0;padding:3px 0}}
+</style>
+<section id="stages"><div class="wrap">
+  <p class="eyebrow">How teams are filtered</p>
+  <h2 style="font-size:clamp(1.7rem,3.8vw,2.4rem)">The design reports decide it</h2>
+  <p class="lead">Both categories run on the same logic: you earn the right to fly by proving the design on paper first. Each stage is an elimination, and the written work carries real weight in the final score.</p>
+  <table class="stages">
+    <thead><tr><th>Stage</th><th>What is submitted</th><th>What it really tests</th></tr></thead>
+    <tbody>
+      <tr><td>Registration</td><td>Team details, members, advisor, declared category</td><td>That the team exists, is eligible, and has filed on time</td></tr>
+      <tr><td>Preliminary design</td><td>Preliminary design report — concept, sizing, analysis, budgets</td><td>Whether the concept closes at all. Most teams are cut here</td></tr>
+      <tr><td>Critical design</td><td>Critical design report — frozen design, test results, manufacturing plan</td><td>Whether you have actually built and tested, or only drawn</td></tr>
+      <tr><td>Flight readiness</td><td>Hardware inspection, safety review, pad checks</td><td>Whether the article in front of the jury matches the one in the report</td></tr>
+      <tr><td>Flight &amp; final</td><td>The flight itself, recovered data, technical presentation</td><td>Whether your predictions held up in the air</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.84rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:12px 16px;margin-top:28px"><strong style="color:var(--text)">Note:</strong> stage names, deadlines and exact requirements are set by the organisers in each competition cycle and are published in the official specification document. The table above describes the general structure; we follow whatever the current specification says, and nothing here replaces it.</p>
+</div></section>
+
+<style>
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.tool{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--surface)}
+.tool h4{margin:0 0 8px;font-family:'Space Grotesk';font-size:1rem}
+.tool p{margin:0;font-size:.89rem;color:var(--muted)}
+.tool span{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);display:block;margin-bottom:10px}
+@media(max-width:860px){.stack{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.stack{grid-template-columns:1fr}}
+</style>
+<section id="stack"><div class="wrap">
+  <p class="eyebrow">Toolchain</p>
+  <h2 style="font-size:clamp(1.7rem,3.8vw,2.4rem)">How the work gets done</h2>
+  <p class="lead">Both domains lean on the same core skills, which is exactly why we chose them together — one team, one toolchain, two flight articles.</p>
+  <div class="stack">
+    <div class="tool"><span>Design</span><h4>3D CAD &amp; drawings</h4><p>Full assembly models of both articles, with dimensioned drawings for every manufactured part and a mass budget maintained from day one.</p></div>
+    <div class="tool"><span>Analysis</span><h4>Structural FEA</h4><p>Load cases for launch, deployment shock and landing — run before material is bought, not after something breaks.</p></div>
+    <div class="tool"><span>Analysis</span><h4>Flight simulation</h4><p>Trajectory and stability prediction, with wind cases, to nominate a target altitude we can actually hit.</p></div>
+    <div class="tool"><span>Electronics</span><h4>PCB design</h4><p>Custom avionics boards, routed in-house and assembled on campus, with a tested fallback to off-the-shelf hardware.</p></div>
+    <div class="tool"><span>Manufacturing</span><h4>Print, machine, lay up</h4><p>3D printing for brackets and housings, machining for load-bearing parts, and composites where stiffness per gram matters.</p></div>
+    <div class="tool"><span>Verification</span><h4>Test campaign</h4><p>Swing tests, ground ejection tests, drop tests, radio range tests. Every number in our report has to come from somewhere real.</p></div>
+  </div>
+</div></section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-family:'Space Grotesk';font-size:1.03rem;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--flame);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);font-size:.95rem;margin:12px 0 0;max-width:72ch}
+</style>
+<section id="faq"><div class="wrap">
+  <p class="eyebrow">Questions we get</p>
+  <h2 style="font-size:clamp(1.7rem,3.8vw,2.4rem)">Before you ask</h2>
+  <div class="faq" style="margin-top:26px">
+    <details open><summary>Do I need to be an aerospace student?</summary><p>No. The team needs mechanical, electronics, computer science, electrical and civil students, plus people who are good at writing, budgeting and logistics. Half of a competition campaign is documentation and money.</p></details>
+    <details><summary>I'm a first-year with no experience. Is that a problem?</summary><p>It is the ideal starting point. First and second years have the time to learn a subsystem properly and still be around for the flight. We teach the tools; you bring the hours.</p></details>
+    <details><summary>How big is the team?</summary><p>We are building to 30–35 members across five subsystem groups — structures, avionics, recovery, propulsion-support and ground station — split across the two flight articles. That is deliberately sized so each group is small enough for everyone in it to own real work, and large enough to run both campaigns at once.</p></details>
+    <details><summary>Has Team Tejas competed before?</summary><p>No. We were founded in 2026 and have not yet entered a competition cycle. We would rather say that plainly than dress up a new club as an established one.</p></details>
+    <details><summary>Why these two categories and not UAV or robotics?</summary><p>They share a toolchain, they are achievable for a first campaign on a student budget, and they are the categories where a well-run small team can genuinely out-engineer a bigger one. A rocket and a CanSat also teach the same core discipline: predict it, build it, then prove the prediction.</p></details>
+    <details><summary>How much time does it take?</summary><p>Expect a steady few hours a week during design phases, and considerably more in the weeks before a report deadline or a test campaign. Subsystem leads carry more.</p></details>
+    <details><summary>Who funds this?</summary><p>Nobody, yet. We are seeking institutional support, software licences and in-kind sponsorship. Travel to the competition is the single largest cost, and we are open about needing help with it.</p></details>
+  </div>
+  <div style="margin-top:44px;display:flex;gap:14px;flex-wrap:wrap">
+    <a style="display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;background:var(--flame);color:#140c00" href="index.html#join">Join the team</a>
+    <a style="display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--line);color:var(--text)" href="index.html#support">Sponsor a subsystem</a>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding:46px 0;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer a{color:var(--muted);text-decoration:none;display:block;margin-bottom:6px}
+footer a:hover{color:var(--flame-soft)}
+.fbrand{font-family:'Space Grotesk';font-weight:700;letter-spacing:.06em;color:var(--text);font-size:1rem;margin-bottom:8px}
+</style>
+<footer><div class="wrap">
+  <div style="max-width:34ch">
+    <p class="fbrand">TEAM TEJAS</p>
+    <p style="margin:0">Student aerospace club · Vidya Vikas Engineering &amp; Technology, Mysuru, Karnataka, India. Founded 2026.</p>
+  </div>
+  <div>
+    <a href="index.html">Home</a><a href="competitions.html">Competitions</a><a href="index.html#join">Join the team</a><a href="index.html#support">Sponsor us</a>
+  </div>
+  <div>
+    <p style="margin:0 0 6px;color:var(--text)">Contact</p>
+    <p style="margin:0">Email and social handles to be added.</p>
+  </div>
+</div></footer>
+
+</body>
+</html>
